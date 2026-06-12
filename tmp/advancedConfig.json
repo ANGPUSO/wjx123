@@ -1,0 +1,10 @@
+{
+    "detectionConfig": {
+        "advancedDetectionFlag": false,
+        "advancedDetectionConfig": []
+    },
+    "sshConfig": {
+        "advancedSshFlag": false,
+        "advancedSshConfig": []
+    }
+}

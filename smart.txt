@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldDetection version="2.0" xmlns="http://www.hikvision.com/ver20/XMLSchema">
+<id>1</id>
+<enabled>true</enabled>
+<startTriggerTime>500</startTriggerTime>
+<endTriggerTime>500</endTriggerTime>
+<normalizedScreenSize>
+<normalizedScreenWidth>1000</normalizedScreenWidth>
+<normalizedScreenHeight>1000</normalizedScreenHeight>
+</normalizedScreenSize>
+<FieldDetectionRegionList size="4" >
+<FieldDetectionRegion version="2.0" xmlns="http://www.hikvision.com/ver20/XMLSchema">
+<id>1</id>
+<enabled>false</enabled>
+<sensitivityLevel>50</sensitivityLevel>
+<timeThreshold>0</timeThreshold>
+<RegionCoordinatesList>
+<RegionCoordinates>
+<positionX>17</positionX>
+<positionY>950</positionY>
+</RegionCoordinates>
+<RegionCoordinates>
+<positionX>979</positionX>
+<positionY>947</positionY>
+</RegionCoordinates>
+<RegionCoordinates>
+<positionX>979</positionX>
+<positionY>30</positionY>
+</RegionCoordinates>
+<RegionCoordinates>
+<positionX>29</positionX>
+<positionY>24</positionY>
+</RegionCoordinates>
+</RegionCoordinatesList>
+<detectionTarget>human,vehicle,animal</detectionTarget>
+<alarmConfidence opt="low,mediumLow,mediumHigh,high">low</alarmConfidence>
+</FieldDetectionRegion>
+<FieldDetectionRegion version="2.0" xmlns="http://www.hikvision.com/ver20/XMLSchema">
+<id>2</id>
+<enabled>false</enabled>
+<sensitivityLevel>50</sensitivityLevel>
+<timeThreshold>0</timeThreshold>
+<detectionTarget>human,vehicle,animal,others</detectionTarget>
+<alarmConfidence opt="low,mediumLow,mediumHigh,high">low</alarmConfidence>
+</FieldDetectionRegion>
+<FieldDetectionRegion version="2.0" xmlns="http://www.hikvision.com/ver20/XMLSchema">
+<id>3</id>
+<enabled>false</enabled>
+<sensitivityLevel>50</sensitivityLevel>
+<timeThreshold>0</timeThreshold>
+<detectionTarget>human,vehicle,animal,others</detectionTarget>
+<alarmConfidence opt="low,mediumLow,mediumHigh,high">low</alarmConfidence>
+</FieldDetectionRegion>
+<FieldDetectionRegion version="2.0" xmlns="http://www.hikvision.com/ver20/XMLSchema">
+<id>4</id>
+<enabled>false</enabled>
+<sensitivityLevel>50</sensitivityLevel>
+<timeThreshold>0</timeThreshold>
+<detectionTarget>human,vehicle,animal,others</detectionTarget>
+<alarmConfidence opt="low,mediumLow,mediumHigh,high">low</alarmConfidence>
+</FieldDetectionRegion>
+</FieldDetectionRegionList>
+<isSupportMultiScene>true</isSupportMultiScene>
+<contAlarmForStaticTargetEnabled>false</contAlarmForStaticTargetEnabled>
+<targetAlarmInterval>5</targetAlarmInterval>
+</FieldDetection>
